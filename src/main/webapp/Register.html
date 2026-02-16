@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Register Page</title>
+<style>
+	form {
+	border: 1px solid black;
+	width: 300px;
+	border-radius: 10px;
+	background-color: gray; 
+	color: white;
+}
+body {
+	background-color: silver;
+}
+h1{
+	color: #00f;
+}
+</style>
+</head>
+<body>
+<center>
+<h1>Welcome to Register Page</h1>
+	<form action="RegisterAction" method="post">
+	<table>
+		<tr>
+			<th>User Id:</th> <td> <input type="text" name="uid"> </td>
+		</tr>
+		<tr>
+			<th>Password:</th> <td> <input type="password" name="pa"> </td>
+		</tr>
+		<tr>
+			<th>Full Name</th> <td> <input type="text" name="fn"> </td>
+		</tr>
+		<tr>
+			<th>Email</th> <td> <input type="email" name="em"> </td>
+		</tr>
+		<tr>
+			<th>Phone Number</th> <td> <input type="number" name="phno"> </td>
+		</tr>
+		<tr>
+			<th>Gender</th> 
+			<td> 
+			<input type="radio" name="gn" value="male"> Male
+			<input type="radio" name="gn" value="female"> Female
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="text-align: center;"> <input type="submit" value="Register"> </td>
+		</tr>
+	</table>
+	</form>
+</center>
+</body>
+</html>
